@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_oled",
+    "version": "1.0.0",
+    "description": "Driver for the onboard SSD1306/I2C monochrome OLED display.",
+    "keywords": "display, oled, ssd1306, i2c, output",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}

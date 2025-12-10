@@ -1,0 +1,22 @@
+{
+    "name": "kcomp_button_select",
+    "version": "1.0.0",
+    "description": "Driver for the onboard SELECT button with click, double-click, and long-press detection.",
+    "keywords": "button, input, fsm, select",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp",
+    "dependencies": [
+        {
+            "name": "kcomp_button"
+        }
+    ]
+}

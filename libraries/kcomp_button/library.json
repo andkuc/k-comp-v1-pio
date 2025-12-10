@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_button",
+    "version": "1.0.0",
+    "description": "Base library containing button state machine structures and debouncing definitions.",
+    "keywords": "button, state-machine, debounce, core",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}

@@ -1,0 +1,22 @@
+{
+    "name": "kcomp_button_start",
+    "version": "1.0.0",
+    "description": "Driver for the onboard START button with click and state detection.",
+    "keywords": "button, input, start",
+     "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp",
+    "dependencies": [
+        {
+            "name": "kcomp_button"
+        }
+    ]
+}

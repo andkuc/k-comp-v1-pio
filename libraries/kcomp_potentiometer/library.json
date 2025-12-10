@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_potentiometer",
+    "version": "1.0.0",
+    "description": "Driver for reading and scaling the onboard analog potentiometer.",
+    "keywords": "potentiometer, analog, input, rotary",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}

@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_distance",
+    "version": "1.0.0",
+    "description": "Driver for the onboard ultrasonic distance sensor (HC-SR04 or similar).",
+    "keywords": "sensor, distance, ultrasonic, input",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}

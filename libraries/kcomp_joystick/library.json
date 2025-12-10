@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_joystick",
+    "version": "1.0.0",
+    "description": "Driver for the analog onboard joystick (X/Y axes and switch input).",
+    "keywords": "joystick, analog, input, controller",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}

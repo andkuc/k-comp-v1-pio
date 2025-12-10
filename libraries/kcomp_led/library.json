@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_led",
+    "version": "1.0.0",
+    "description": "Driver for the onboard indicator LED.",
+    "keywords": "led, output, light",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}
