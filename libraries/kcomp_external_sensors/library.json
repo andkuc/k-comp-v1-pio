@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_external_sensors",
+    "version": "1.0.0",
+    "description": "Libraries for diverse sensors (usually breakout boards).",
+    "keywords": "joystick, analog, input, controller",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}
