@@ -1,0 +1,17 @@
+{
+    "name": "kcomp_communication",
+    "version": "1.0.0",
+    "description": "Driver for communication with the onboard Wi-Fi module (e.g., AT command set for ESP-01), bluetooth, CH9329, ...",
+    "keywords": "wifi, network, communication, serial, esp, usb, hid",
+    "authors":
+        [
+            {
+                "name": "Andreas Kucher",
+                "email": "andreas.kucher@gmail.com",
+                "url": "https://github.com/andkuc"
+            }
+        ],
+    "homepage": "https://github.com/andkuc",
+    "frameworks": "arduino",
+    "platforms": "kcomp"
+}
